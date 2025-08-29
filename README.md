@@ -19,7 +19,7 @@
 
 **Componentes Necessários:**
 - 1 Arduino Uno
-- 3 LEDs (vermelho, amarelo, verde)
+- 3 LEDs (vermelho, amarelo, verde) ou um LED Semaforo (diferença é que o GND vai ser só 1 (um) e não precisa de resistor)
 - 3 Resistores de 220Ω
 
 **Conexões:**
