@@ -85,7 +85,7 @@ void startGame() {
   for (int i = 0; i < 3; i++) {
     digitalWrite(leds[i], LOW);
   }
-  
+  Serial.println("=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
   Serial.println("Jogo Genius Iniciado!");
   Serial.println("Memorize a sequência e repita-a.");
   Serial.println("Nível: " + String(level));
@@ -111,6 +111,7 @@ void playSequence() {
 }
 
 bool getPlayerInput() {
+  Serial.println("=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
   Serial.println("Sua vez! Repita a sequência.");
   
   for (int i = 0; i < level; i++) {
@@ -192,7 +193,9 @@ void levelUp() {
 }
 
 void gameOver() {
+  Serial.println("=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
   Serial.println("Game Over! Pontuação final: " + String(level - 1));
+  Serial.println("=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
   tone(BUZZER, ERROR_FREQ, 1000);
   
   // Pisca os LEDs rapidamente para indicar fim de jogo
